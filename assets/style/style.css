@@ -1,0 +1,83 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.sala.horizontal {
+    display: flex;
+    flex-direction: column; 
+    gap: 5px;
+    padding: 15px; 
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.fileira {
+    display: flex;
+    flex-direction: row; 
+    gap: 5px;
+}
+
+.mesa-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.mesa {
+    width: 120px;
+    height: 80px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.cadeira-sup, .cadeira-inf {
+    width: 40px;
+    height: 20px;
+    border-radius: 5px;
+    position: absolute;
+}
+
+.cadeira-sup {
+    top: -15px;
+}
+
+.cadeira-inf {
+    bottom: -15px;
+}
+
+/* Cores */
+.default {
+    background-color: #d1d1d1;
+}
+
+.livre {
+    background-color: #90ee90;
+}
+
+.ocupado {
+    background-color: #ffb6c1; 
+}
+
+.usuario {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 3px solid #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
